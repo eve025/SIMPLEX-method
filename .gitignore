@@ -1,0 +1,6 @@
+# Archivos de configuración de Windows
+desktop.ini
+
+# Archivos temporales de C/C++
+*.exe
+*.txt # Para no subir los archivos Simplex.cpp.txt, etc.
